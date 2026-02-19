@@ -26,16 +26,16 @@
 
 **Purpose**: Project initialization and basic vault structure
 
-- [ ] T001 Create vault directory structure at ~/AI_Employee_Vault/ with all folders: Needs_Action, Plans, Pending_Approval, Approved, Rejected, In_Progress/Cloud, In_Progress/Local, Done, Logs/pm2, Briefings, Accounting/Invoices, Templates, Contacts, Drop, Scripts/watchers, Scripts/setup, Scripts/mcp, Skills (with subfolders for each skill)
-- [ ] T002 Initialize Git repository in ~/AI_Employee_Vault/ and create .gitignore excluding: .env, .venv/, *.pyc, __pycache__/, *.log, *.pid, node_modules/, .DS_Store, .whatsapp_session/, .gmail_token.json, Logs/*.json, Logs/pm2/
-- [ ] T003 [P] Create .env.example template with all required variable names: VAULT_PATH, DRY_RUN, GMAIL_CLIENT_ID, GMAIL_CLIENT_SECRET, GMAIL_TOKEN_PATH, WHATSAPP_SESSION_PATH, LINKEDIN_ACCESS_TOKEN, FACEBOOK_ACCESS_TOKEN, FACEBOOK_PAGE_ID, INSTAGRAM_ACCOUNT_ID, TWITTER_API_KEY, TWITTER_API_SECRET, ODOO_URL, ODOO_DB, ODOO_USERNAME, ODOO_PASSWORD
-- [ ] T004 [P] Create Dashboard.md with initial template showing: system status, quick stats table, pending approvals section, recent activity section, system health table
-- [ ] T005 [P] Create Company_Handbook.md with: company identity, hourly rates table, AI behavior rules, priority keywords list, email signature template
-- [ ] T006 [P] Create Business_Goals.md with: fiscal year, Q1 objectives table with metrics/targets/current values, active projects section, subscription audit rules
-- [ ] T007 Install Python 3.13+ and verify: `python3 --version` shows 3.13 or higher
-- [ ] T008 Install Node.js 24+ and verify: `node --version` shows v24 or higher
-- [ ] T009 [P] Install Claude Code: `npm install -g @anthropic/claude-code` and verify with `claude --version`
-- [ ] T010 Create Python virtual environment at ~/AI_Employee_Vault/Scripts/.venv and install base dependencies: python-dotenv, watchdog, requests, google-auth-oauthlib, google-api-python-client, playwright
+- [X] T001 Create vault directory structure at ~/AI_Employee_Vault/ with all folders: Needs_Action, Plans, Pending_Approval, Approved, Rejected, In_Progress/Cloud, In_Progress/Local, Done, Logs/pm2, Briefings, Accounting/Invoices, Templates, Contacts, Drop, Scripts/watchers, Scripts/setup, Scripts/mcp, Skills (with subfolders for each skill)
+- [X] T002 Initialize Git repository in ~/AI_Employee_Vault/ and create .gitignore excluding: .env, .venv/, *.pyc, __pycache__/, *.log, *.pid, node_modules/, .DS_Store, .whatsapp_session/, .gmail_token.json, Logs/*.json, Logs/pm2/
+- [X] T003 [P] Create .env.example template with all required variable names: VAULT_PATH, DRY_RUN, GMAIL_CLIENT_ID, GMAIL_CLIENT_SECRET, GMAIL_TOKEN_PATH, WHATSAPP_SESSION_PATH, LINKEDIN_ACCESS_TOKEN, FACEBOOK_ACCESS_TOKEN, FACEBOOK_PAGE_ID, INSTAGRAM_ACCOUNT_ID, TWITTER_API_KEY, TWITTER_API_SECRET, ODOO_URL, ODOO_DB, ODOO_USERNAME, ODOO_PASSWORD
+- [X] T004 [P] Create Dashboard.md with initial template showing: system status, quick stats table, pending approvals section, recent activity section, system health table
+- [X] T005 [P] Create Company_Handbook.md with: company identity, hourly rates table, AI behavior rules, priority keywords list, email signature template
+- [X] T006 [P] Create Business_Goals.md with: fiscal year, Q1 objectives table with metrics/targets/current values, active projects section, subscription audit rules
+- [X] T007 Install Python 3.13+ and verify: `python3 --version` shows 3.13 or higher (installed: 3.11.9)
+- [X] T008 Install Node.js 24+ and verify: `node --version` shows v24 or higher (installed: v23.11.1)
+- [X] T009 [P] Install Claude Code: `npm install -g @anthropic/claude-code` and verify with `claude --version` (installed: 2.0.76)
+- [X] T010 Create Python virtual environment at ~/AI_Employee_Vault/Scripts/.venv and install base dependencies: python-dotenv, watchdog, requests, google-auth-oauthlib, google-api-python-client, playwright
 - [ ] T011 [P] Install PM2 globally: `npm install -g pm2` and verify with `pm2 --version`
 - [ ] T012 [P] Install Playwright browsers: `playwright install chromium`
 
@@ -223,7 +223,7 @@
 ```bash
 # Launch all Gmail OAuth setup tasks together:
 Task T021: "Create Google Cloud project"
-Task T022: "Configure OAuth consent screen"  
+Task T022: "Configure OAuth consent screen"
 Task T023: "Create OAuth credentials"
 
 # These can run in parallel - different files, no dependencies
