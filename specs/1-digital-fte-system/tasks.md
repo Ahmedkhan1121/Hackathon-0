@@ -178,6 +178,50 @@
 
 ---
 
+## Phase 9: Platinum Tier - Cloud/Local Hybrid
+
+**Purpose**: Production-ready 24/7 operation with secure cloud/local separation
+
+### Cloud VM Setup
+
+- [ ] T067 [P] [PLATINUM] Provision cloud VM (Oracle Free Tier or AWS): 2 CPU, 4GB RAM, 50GB storage
+- [ ] T068 [P] [PLATINUM] Configure firewall: allow SSH only from trusted IP
+- [ ] T069 [PLATINUM] Install dependencies on cloud: Python 3.11, Node.js 20, Git, PM2, Claude Code
+- [ ] T070 [PLATINUM] Clone vault to cloud VM via private Git repository
+- [ ] T071 [P] [PLATINUM] Create cloud .env with CLOUD_AGENT=true, NO sensitive credentials
+
+### Git Sync Configuration
+
+- [ ] T072 [P] [PLATINUM] Create private GitHub/GitLab repository
+- [ ] T073 [P] [PLATINUM] Configure Git credentials (personal access token or SSH key)
+- [ ] T074 [PLATINUM] Setup cloud auto-sync cron job (every 5 minutes)
+- [ ] T075 [PLATINUM] Setup local auto-sync cron job or scheduled task
+- [ ] T076 [PLATINUM] Test bi-directional sync: cloud→local→cloud cycle
+
+### Work Distribution
+
+- [ ] T077 [P] [PLATINUM] Create cloud-handoff Agent Skill: cloud/local work distribution rules
+- [ ] T078 [P] [PLATINUM] Create sync-monitor Agent Skill: vault sync status monitoring
+- [ ] T079 [PLATINUM] Configure cloud agent: draft-only mode, no send capabilities
+- [ ] T080 [PLATINUM] Configure local agent: full execution capabilities
+- [ ] T081 [PLATINUM] Test cloud→local handoff: cloud creates draft, local executes
+
+### Health Monitoring
+
+- [ ] T082 [P] [PLATINUM] Deploy health_monitor.py to cloud and local
+- [ ] T083 [PLATINUM] Configure email alerts: SMTP credentials, alert email
+- [ ] T084 [PLATINUM] Add health monitor to PM2 on cloud and local
+- [ ] T085 [PLATINUM] Test health alert: stop process, verify email received
+
+### Production Testing
+
+- [ ] T086 [PLATINUM] Run 30-day stability test: cloud uptime, sync reliability
+- [ ] T087 [PLATINUM] Document production issues and resolutions
+- [ ] T088 [P] [PLATINUM] Create hackathon submission video (5-10 min)
+- [ ] T089 [PLATINUM] Complete hackathon submission form: https://forms.gle/JR9T1SJq5rmQyGkGA
+
+---
+
 ## Dependencies & Execution Order
 
 ### Phase Dependencies
