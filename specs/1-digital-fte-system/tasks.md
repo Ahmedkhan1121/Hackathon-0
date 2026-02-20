@@ -47,14 +47,14 @@
 
 **⚠️ CRITICAL**: No user story work can begin until this phase is complete
 
-- [ ] T013 [P] Create Skills/file-triage/SKILL.md with: Purpose (read files in /Needs_Action and categorize), When to Use (when orchestrator detects new files), Process steps (read file, check type in YAML, assign priority, create Plan.md, create approval if needed, move to In_Progress), Output format (PLAN_*.md with YAML frontmatter), Completion signal (<promise>TASK_COMPLETE</promise>)
-- [ ] T014 Create Scripts/watchers/filesystem_watcher.py with: DRY_RUN mode support, monitoring of /Drop/ folder every 5 seconds, creation of FILE_*.md metadata files in /Needs_Action/ with skill_to_use: file-triage, deletion of original from /Drop/ after processing, logging module usage (no print statements)
+- [X] T013 [P] Create Skills/file-triage/SKILL.md with: Purpose (read files in /Needs_Action and categorize), When to Use (when orchestrator detects new files), Process steps (read file, check type in YAML, assign priority, create Plan.md, create approval if needed, move to In_Progress), Output format (PLAN_*.md with YAML frontmatter), Completion signal (<promise>TASK_COMPLETE</promise>)
+- [X] T014 Create Scripts/watchers/filesystem_watcher.py with: DRY_RUN mode support, monitoring of /Drop/ folder every 5 seconds, creation of FILE_*.md metadata files in /Needs_Action/ with skill_to_use: file-triage, deletion of original from /Drop/ after processing, logging module usage (no print statements)
 - [ ] T015 Test filesystem watcher in DRY_RUN mode: start watcher in terminal 1, drop test file in terminal 2, verify FILE_*.md created in /Needs_Action/, verify watcher logs show detection
-- [ ] T016 Create Scripts/orchestrator.py with: 5-minute cycle loop, SKILL_MAP dictionary for task type to skill mapping, claim-by-move pattern to /In_Progress/Local/, subprocess invocation of Claude Code with skill prompt, JSON audit logging to /Logs/YYYY-MM-DD.json, DRY_RUN mode support, Dashboard.md auto-update
-- [ ] T017 [P] Create ecosystem.config.js for PM2 with 3 processes: gmail-watcher (Scripts/watchers/gmail_watcher.py), whatsapp-watcher (Scripts/watchers/whatsapp_watcher.py), orchestrator (Scripts/orchestrator.py) - all with autorestart=true, max_restarts limits, log file paths
-- [ ] T018 Test Claude Code workspace integration: run `claude code --prompt "List all folders in this vault"` from ~/AI_Employee_Vault/, verify Claude can read directory structure without errors
+- [X] T016 Create Scripts/orchestrator.py with: 5-minute cycle loop, SKILL_MAP dictionary for task type to skill mapping, claim-by-move pattern to /In_Progress/Local/, subprocess invocation of Claude Code with skill prompt, JSON audit logging to /Logs/YYYY-MM-DD.json, DRY_RUN mode support, Dashboard.md auto-update
+- [X] T017 [P] Create ecosystem.config.js for PM2 with 3 processes: gmail-watcher (Scripts/watchers/gmail_watcher.py), whatsapp-watcher (Scripts/watchers/whatsapp_watcher.py), orchestrator (Scripts/orchestrator.py) - all with autorestart=true, max_restarts limits, log file paths
+- [X] T018 Test Claude Code workspace integration: run `claude code --prompt "List all folders in this vault"` from ~/AI_Employee_Vault/, verify Claude can read directory structure without errors
 - [ ] T019 Test file-triage skill invocation: create test task file in /Needs_Action/ with type: file_drop, run Claude with prompt to use file-triage skill from Skills/file-triage/SKILL.md, verify Plan.md created in /Plans/, verify completion signal in output
-- [ ] T020 [P] Create Scripts/ralph_loop.py with: completion signal detection (<promise>TASK_COMPLETE</promise>), max iterations limit (default 10), re-injection of prompt if incomplete, logging of iteration count, timeout protection
+- [X] T020 [P] Create Scripts/ralph_loop.py with: completion signal detection (<promise>TASK_COMPLETE</promise>), max iterations limit (default 10), re-injection of prompt if incomplete, logging of iteration count, timeout protection
 
 **Checkpoint**: Foundation ready - user story implementation can now begin in parallel
 
