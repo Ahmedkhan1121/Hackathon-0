@@ -36,8 +36,8 @@
 - [X] T008 Install Node.js 24+ and verify: `node --version` shows v24 or higher (installed: v23.11.1)
 - [X] T009 [P] Install Claude Code: `npm install -g @anthropic/claude-code` and verify with `claude --version` (installed: 2.0.76)
 - [X] T010 Create Python virtual environment at ~/AI_Employee_Vault/Scripts/.venv and install base dependencies: python-dotenv, watchdog, requests, google-auth-oauthlib, google-api-python-client, playwright
-- [ ] T011 [P] Install PM2 globally: `npm install -g pm2` and verify with `pm2 --version`
-- [ ] T012 [P] Install Playwright browsers: `playwright install chromium`
+- [X] T011 [P] Install PM2 globally: `npm install -g pm2` and verify with `pm2 --version`
+- [X] T012 [P] Install Playwright browsers: `playwright install chromium`
 
 ---
 
